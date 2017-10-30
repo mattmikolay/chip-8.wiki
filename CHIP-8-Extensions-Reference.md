@@ -1,6 +1,6 @@
 Since its introduction in the 1970s, the CHIP-8 programming language has spawned a variety of dialects and descendant languages. This document aims to briefly describe the various programming languages related to CHIP-8. Entries are listed chronologically.
 
-This document should not be considered comprehensive; certain CHIP-8 descendants may be missing. To suggest a revision, please contact the author via [mattmik.com](http://www.mattmik.com/).
+This document should not be considered comprehensive; certain CHIP-8 descendants may be missing. To suggest a revision, please [open an issue](https://github.com/mattmikolay/chip-8/issues).
 
 ## CHIP-8C (RCA, 1978)
 Described as “the color-language addition to CHIP-8,” CHIP-8C promised control of three background colors and eight foreground colors in conjunction with RCA's VIP Color Board. It is not known whether this language was released publicly, or if it eventually grew into RCA's CHIP-8X. [9]
