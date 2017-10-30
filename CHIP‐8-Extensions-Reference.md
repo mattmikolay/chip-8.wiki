@@ -1,3 +1,5 @@
+**Note: This document is licensed under [Creative Commons Attribution Share Alike 4.0](http://creativecommons.org/licenses/by-sa/4.0/).**
+
 Since its introduction in the 1970s, the CHIP-8 programming language has spawned a variety of dialects and descendant languages. This document aims to briefly describe the various programming languages related to CHIP-8. Entries are listed chronologically.
 
 This document should not be considered comprehensive; certain CHIP-8 descendants may be missing. To suggest a revision, please [open an issue](https://github.com/mattmikolay/chip-8/issues).
