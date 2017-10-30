@@ -39,7 +39,7 @@ An expansion of the CHIP-8 instruction set first introduced as a modification of
 A modern extension to the CHIP-8 language providing an expanded screen resolution, larger sprites, color graphics, and digital sound. [14, 15]
 
 ## XO-CHIP (John Earnest, 2014)
-A modern extension to the CHIP-8 language introduced alongside the Octo IDE. This variant supports additional save and load instructions, color graphics, programmable audio, and screen scrolling. [5]
+A modern extension to the CHIP-8 language introduced alongside the [Octo](https://github.com/JohnEarnest/Octo) IDE. This variant supports additional save and load instructions, color graphics, programmable audio, and screen scrolling. [5]
 
 # References
 [1]: Erik Bryntse. *SUPER-CHIP v1.1 (now with scrolling)*. May 28, 1991. URL: http://devernay.free.fr/hacks/chip8/schip.txt (visited on 12/21/2015).
