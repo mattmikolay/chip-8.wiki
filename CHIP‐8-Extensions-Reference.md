@@ -18,7 +18,7 @@ A modified version of CHIP-8 providing an expanded screen resolution of 128 x 64
 A modification to the original CHIP-8 interpreter, and an optional extension to Rick Simpson's CHIP-8I language, that adds another instruction to read from the VIP's input port. This change was made to allow for the creation of two-player games controlled by an ASCII keyboard. [\[12\]](#references)
 
 ## HI-RES CHIP-8 (Tom Swan, 1980)
-A modified version of CHIP-8 providing an expanded screen resolution of 128 x 64 and increased speed. [\[11\]](#references)
+A modified version of CHIP-8 providing an expanded screen resolution of 64 x 128 and increased speed. [\[11\]](#references)
 
 ## CHIP-8III (John Chmielewski, 1980)
 A modified version of CHIP-8 aimed at providing the functionality of both Rick Simpson's CHIP-8I and Tom Swan's CHIP-8 II while maintaining compatibility with the original CHIP-8 language. [\[3\]](#references)
