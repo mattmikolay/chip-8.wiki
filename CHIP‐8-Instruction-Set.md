@@ -20,9 +20,9 @@ The following table contains all thirty-five instructions in the CHIP-8 instruct
 |   `8XY3`    | Set `VX` to `VX` XOR `VY` |
 |   `8XY4`    | Add the value of register `VY` to register `VX`<br>Set `VF` to `01` if a carry occurs<br>Set `VF` to `00` if a carry does not occur |
 |   `8XY5`    | Subtract the value of register `VY` from register `VX`<br>Set `VF` to `00` if a borrow occurs<br>Set `VF` to `01` if a borrow does not occur |
-|   `8XY6`    | Store the value of register `VY` shifted right one bit in register `VX`[¹](#notes)<br>Set register `VF` to the least significant bit prior to the shift |
+|   `8XY6`    | Store the value of register `VY` shifted right one bit in register `VX`[¹](#notes)<br>Set register `VF` to the least significant bit prior to the shift<br>`VY` is unchanged |
 |   `8XY7`    | Set register `VX` to the value of `VY` minus `VX`<br>Set `VF` to `00` if a borrow occurs<br>Set `VF` to `01` if a borrow does not occur |
-|   `8XYE`    | Store the value of register `VY` shifted left one bit in register `VX`[¹](#notes)<br>Set register `VF` to the most significant bit prior to the shift |
+|   `8XYE`    | Store the value of register `VY` shifted left one bit in register `VX`[¹](#notes)<br>Set register `VF` to the most significant bit prior to the shift<br>`VY` is unchanged |
 |   `9XY0`    | Skip the following instruction if the value of register `VX` is not equal to the value of register `VY` |
 |   `ANNN`    | Store memory address `NNN` in register `I` |
 |   `BNNN`    | Jump to address `NNN + V0` |
