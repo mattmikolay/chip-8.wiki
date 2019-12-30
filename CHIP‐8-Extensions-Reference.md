@@ -35,6 +35,9 @@ A modified version of CHIP-8 supporting hardware I/O while maintaining compatibi
 ## CHIP-8M (Steven V. Gunhouse, 1982 – 1983)
 A modified version of CHIP-8 providing instructions to output International Morse Code tones. [\[7\]](#references)
 
+## CHIP-8 AE (Mike E. Franklin, Tony Hill, Larry Owen, 1984)
+A modified version of CHIP-8 for both the CDP1861 PIXIE chip and the ACE VDU display board. This variant provides lo-res, med-res, and hi-res graphic modes; 16 banks of 16 variables each; 16 timers; ASCII keyboard support; and ASCII character output. [\[16, 17\]](#references)
+
 ## SUPER-CHIP (Erik Bryntse, 1991)
 An expansion of the CHIP-8 instruction set first introduced as a modification of Andreas Gustafsson's CHIP-8 emulator for the Hewlett-Packard HP 48 series of calculators. This CHIP-8 variant offers a higher screen resolution, larger sprites, larger fonts, screen scrolling, and more. It is also known as “S-CHIP”. [\[1\]](#references)
 
@@ -74,3 +77,7 @@ A modern extension to the CHIP-8 language introduced alongside the [Octo](https:
 [14]: Martijn Wenting. *MEGACHIP8 DEVKIT (CHIP-8/SUPERCHIP, MEGACHIP8, 2007)*. URL: http://www.revival-studios.com/other.php (visited on 12/21/2015).
 
 [15]: Martijn Wenting. *MEGA-CHIP8 v1.0b*. URL: http://github.com/gcsmith/gchip/blob/master/docs/megachip10.txt (visited on 12/21/2015).
+
+[16]: “CHIP-8 AE (ACE EXTENDED)”. In: *Ipso Facto* 40 (May 1984), pp. 12–29.
+
+[17]: M.E. Franklin. “CHIP 8 AE Disassembler”. In: *Ipso Facto* 41 (July 1984), pp. 37–40.
