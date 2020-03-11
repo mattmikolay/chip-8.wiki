@@ -43,7 +43,7 @@ The CHIP-8 interpreter provides two programmable timers, the *delay timer* and t
 
 Similar to a data register, a timer can be loaded with an unsigned 8-bit value; the instructions `FX15` and `FX18` are used to set the values of the delay timer and sound timer respectively. When a timer is set to a non-zero value, it will count down at a rate of sixty hertz until zero is reached.
 
-The sound timer provides CHIP-8's only facility for sound output. When the sound timer's value is non-zero, a tone will be emitted from the system's speaker. The frequency and waveform of this tone are unspecified. As noted in the COSMAC VIP manual, the minimum value that the timer will respond to is `0x02`. [\[4\]](#references) Thus, setting the timer to a value of `0x01` will have no audible effect.
+The sound timer provides CHIP-8's only facility for sound output. While the sound timer's value is non-zero, a tone will be emitted from the system's speaker. The frequency and waveform of this tone are unspecified. As noted in the COSMAC VIP manual, the minimum value that the timer will respond to is `0x02`. [\[4\]](#references) Thus, setting the timer to a value of `0x01` will have no audible effect.
 
 The delay timer is used by CHIP-8 programs to coordinate events. At any moment in time, the value of the delay timer can be loaded into a data register using the `FX07` instruction.
 
