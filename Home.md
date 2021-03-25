@@ -1,3 +1,7 @@
-**Note: Documentation in this wiki is licensed under [Creative Commons Attribution Share Alike 4.0](http://creativecommons.org/licenses/by-sa/4.0/).**
-
 Welcome to the CHIP-8 wiki!
+
+## License
+Every page in this wiki is licensed under a [Creative Commons] license. Please
+see individual pages for details.
+
+[Creative Commons]: https://creativecommons.org/
