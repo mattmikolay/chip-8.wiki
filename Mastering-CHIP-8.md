@@ -1,9 +1,9 @@
 **Note: This document is licensed under [Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported](http://creativecommons.org/licenses/by-nc-nd/3.0/).**
 
-The following article is a document I've been working on for quite some time.
+The following article is a document I’ve been working on for quite some time.
 Unfortunately, finishing it always seems to get pushed to the back-burner when
-other commitments arise. I'm hoping that by posting it here and adding to it
-over time, I'll be able to finally complete it. If you have any suggestions or
+other commitments arise. I’m hoping that by posting it here and adding to it
+over time, I’ll be able to finally complete it. If you have any suggestions or
 comments, feel free to email me!
 
 Hexadecimal values are written in `monospaced` font. Assume all monospaced numbers
@@ -27,7 +27,7 @@ even spawned a multitude of dialects providing additional features.
 
 Today, CHIP-8 remains popular in the hobbyist communities surrounding the
 computers on which it was once implemented. CHIP-8 interpreters, often
-mislabeled as "emulators," are increasingly common on a wide variety of
+mislabeled as “emulators,” are increasingly common on a wide variety of
 platforms, allowing any individual to run a CHIP-8 program in the absence of an
 original hobbyist computer. This abundance of interpreters is due to the
 similarity in design between a CHIP-8 interpreter and a system emulator; those
@@ -50,7 +50,7 @@ represented using four hexadecimal digits. For example, one common instruction
 is the `00E0` instruction, which is used to clear the screen of all graphics
 data.
 
-Certain CHIP-8 instructions accept 'arguments' to specify the values which
+Certain CHIP-8 instructions accept ‘arguments’ to specify the values which
 should be read or modified by a given instruction when encountered by the
 interpreter. An argument is passed to an instruction of this type also as a
 hexadecimal digit. When an instruction is presented in this document containing
@@ -154,7 +154,7 @@ as a flag.
 
 The most primitive operation involving a data register is to set the value of
 any given register. Two instructions exist to perform this function: one to set
-a register to a specific eight bit value, and another to set a register's value
+a register to a specific eight bit value, and another to set a register’s value
 to that of another given register:
 
 | Instruction | Description |
@@ -202,7 +202,7 @@ Observe that the only difference between these two subtraction instructions is
 which register is subtracted from which: which register is the minuend, and
 which is the subtrahend.
 
-Similar to the `8XY4` instruction's usage of the VF register as a carry flag,
+Similar to the `8XY4` instruction’s usage of the VF register as a carry flag,
 these two subtraction instructions use the VF register to signal when a borrow
 occurs. Because data registers can only store unsigned values, a borrow will
 occur when the interpreter is instructed to subtract a value from a given
@@ -244,7 +244,7 @@ bit, the instruction `8666` can be used.
 
 Often it is useful for a program or game to generate a random number for some
 sort of mathematical application. For this reason, CHIP-8 provides an
-instruction to set a register to a "random"† value.
+instruction to set a register to a “random”† value.
 
 | Instruction | Description |
 |:-----------:|:-----------:|
@@ -256,7 +256,7 @@ instruction. When the CHIP-8 interpreter is commanded to generate a random
 number, it chooses a random value between `00` and `FF`. It then logical ANDs
 this value with the byte mask before placing it in the target register.
 
-†The word "random" is placed in quotes to emphasize that a computer can never
+†The word “random” is placed in quotes to emphasize that a computer can never
 truly generate a random number. Instead, the values return by random number
 generation routines will always be pseudo-random and dependant upon some
 external mathematical operation.
@@ -267,7 +267,7 @@ Often it is necessary to instruct the interpreter to execute code in a different
 section of a program, or repeat certain sections of code one or more times.
 Fortunately, the CHIP-8 language provides utilities to manipulate flow control.
 
-The simplest instructions used to modify flow control are "jumps," which
+The simplest instructions used to modify flow control are “jumps,” which
 commands the interpreter to continue the execution of a program from another
 memory address. Two jump commands exist in the CHIP-8 language: one to simply
 jump to a given address, and another to jump to an address with an offset
@@ -386,7 +386,7 @@ this value is non-zero, the delay timer will begin counting down until it
 reaches zero. The second is used to read the current value of the delay timer
 into a given register. This register can then be used to conditionally branch in
 the manner introduced in the previous section, allowing certain actions to occur
-based on the delay timer's value.
+based on the delay timer’s value.
 
 | Instruction | Description |
 |:-----------:|:-----------:|
@@ -413,7 +413,7 @@ The CHIP-8 programming language is able to detect input from a sixteen key
 keypad, with each key corresponding to a single unique hexadecimal digit.
 Computers like the COSMAC VIP and the ETI-660 actually provided the user with a
 hex keypad for input, but modern machines often lack such devices. For this
-reason, CHIP-8 "emulators" often map the key presses of a standard keyboard in
+reason, CHIP-8 “emulators” often map the key presses of a standard keyboard in
 order to simulate the key presses of a hex keypad.
 
 CHIP-8 includes three instructions to detect input from the keypad. The simplest
@@ -519,7 +519,7 @@ sprite data.
 ## XOR Mode
 
 All sprites are drawn to the screen using an exclusive-or (XOR) mode; when a
-request to draw a sprite is processed, the given sprite's data is XOR'd with the
+request to draw a sprite is processed, the given sprite’s data is XOR’d with the
 current graphics data of the screen. This mode of operation allows for the
 absence of an instruction to erase a sprite at a given position. Instead, when
 the programmer wishes to erase a sprite, they simply have to redraw that same
@@ -605,11 +605,15 @@ instruction can be used.
 |:-----------:|:-----------:|
 |   `FX65`    | Fill registers V0 to VX inclusive with the values stored in memory starting at address I<br>I is set to I + X + 1 after operation |
 
-Notice that after both of these operations, the value of the I register will be incremented by X + 1. This is due to the changing of addresses by the interpreter.
+Notice that after both of these operations, the value of the I register will be
+incremented by X + 1. This is due to the changing of addresses by the
+interpreter.
 
 ## Conclusion
 
-Despite its minimalist design, the CHIP-8 language provides the programmer with thirty-five powerful commands with which complexity can be built. Please check back in the future as more is added to this tutorial!
+Despite its minimalist design, the CHIP-8 language provides the programmer with
+thirty-five powerful commands with which complexity can be built. Please check
+back in the future as more is added to this tutorial!
 
 ## Instruction Reference Table
 
