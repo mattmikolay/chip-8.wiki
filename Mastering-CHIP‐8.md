@@ -1,10 +1,9 @@
-**Note: This document is licensed under [Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported](http://creativecommons.org/licenses/by-nc-nd/3.0/).**
+**Author’s note (March 27, 2021): I wrote this CHIP-8 tutorial many years ago.
+It will remain here for reference purposes. If you’re building a CHIP-8
+emulator, I recommend reading the
+[CHIP-8 Technical Reference](./CHIP‐8-Technical-Reference) instead.**
 
-The following article is a document I’ve been working on for quite some time.
-Unfortunately, finishing it always seems to get pushed to the back-burner when
-other commitments arise. I’m hoping that by posting it here and adding to it
-over time, I’ll be able to finally complete it. If you have any suggestions or
-comments, feel free to email me!
+This document is licensed under [Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported](http://creativecommons.org/licenses/by-nc-nd/3.0/).
 
 Hexadecimal values are written in `monospaced` font. Assume all monospaced numbers
 are hexadecimal unless otherwise stated.
