@@ -226,7 +226,7 @@ using the following instructions:
 | Instruction | Description |
 |:-----------:|:-----------:|
 |   `8XY6`    | Store the value of register VY shifted right one bit in register VX<br>Set register VF to the least significant bit prior to the shift |
-|   `8XY1`    | Store the value of register VY shifted left one bit in register VX<br>Set register VF to the most significant bit prior to the shift |
+|   `8XYE`    | Store the value of register VY shifted left one bit in register VX<br>Set register VF to the most significant bit prior to the shift |
 
 Take note that the register shift instructions modify the VF register to store a
 value of `00` or `01` depending upon the bit that was shifted out of place. If a
